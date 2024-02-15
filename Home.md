@@ -46,3 +46,49 @@ Error: no gitconfig to be found at /Users/hwakabayashi/git
     $ github-label-setup --token xxx
 # (...)
 ```
+
+Navigate to target directory and just run with PAT:
+```shell
+# Seems used default preset in labels.json
+# https://github.com/azu/github-label-setup/blob/master/labels.json
+24-02-15 12:07:20 git/gists [main] % export TOKEN='*****'
+24-02-15 12:09:18 git/gists [main] % github-label-setup --token $TOKEN                      
+Validating provided labels
+Fetching labels from GitHub
+Missing: the "duplicate" label is missing from the repo. It will be created.
+Missing: the "help wanted" label is missing from the repo. It will be created.
+Missing: the "good first issue" label is missing from the repo. It will be created.
+Missing: the "Priority: Critical" label is missing from the repo. It will be created.
+Missing: the "Priority: High" label is missing from the repo. It will be created.
+Missing: the "Priority: Medium" label is missing from the repo. It will be created.
+Missing: the "Priority: Low" label is missing from the repo. It will be created.
+Missing: the "Status: Abandoned" label is missing from the repo. It will be created.
+Missing: the "Status: Blocked" label is missing from the repo. It will be created.
+Missing: the "Status: In Progress" label is missing from the repo. It will be created.
+Missing: the "Status: Proposal" label is missing from the repo. It will be created.
+Missing: the "Status: PR Welcome" label is missing from the repo. It will be created.
+Missing: the "Status: Review Needed" label is missing from the repo. It will be created.
+Missing: the "Status: Need More Info" label is missing from the repo. It will be created.
+Missing: the "Type: Breaking Change" label is missing from the repo. It will be created.
+Changed: the "bug" label in the repo is out of date. It will be updated to "Type: Bug" with color "#ee0701" and description "Bug or Bug fixes".
+Missing: the "Type: Documentation" label is missing from the repo. It will be created.
+Missing: the "Type: Feature" label is missing from the repo. It will be created.
+Missing: the "Type: Refactoring" label is missing from the repo. It will be created.
+Missing: the "Type: Testing" label is missing from the repo. It will be created.
+Missing: the "Type: Maintenance" label is missing from the repo. It will be created.
+Missing: the "Type: CI" label is missing from the repo. It will be created.
+Missing: the "Type: Question" label is missing from the repo. It will be created.
+Missing: the "Type: Security" label is missing from the repo. It will be created.
+Changed: the "dependencies" label in the repo is out of date. It will be updated to "Type: Dependencies" with color "#0366d6" and description "Dependency issues or Changes to dependency files".
+Missing: the "Type: Meta" label is missing from the repo. It will be created.
+Missing: the "Type: Release" label is missing from the repo. It will be created.
+Added: the "C" label in the repo is not expected. It will be deleted.
+Added: the "documentation" label in the repo is not expected. It will be deleted.
+Added: the "Generic" label in the repo is not expected. It will be deleted.
+Added: the "Node.js" label in the repo is not expected. It will be deleted.
+Added: the "PowerShell" label in the repo is not expected. It will be deleted.
+Added: the "Python" label in the repo is not expected. It will be deleted.
+Added: the "ShellScript" label in the repo is not expected. It will be deleted.
+Applying label changes, please wait…
+Labels updated
+```
