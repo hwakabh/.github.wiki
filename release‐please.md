@@ -1,0 +1,2 @@
+## release-please
+Note that Release pipeline of this repository has intentionally disabled, since jobs by release-please-action fails with permission error with templated repository, and since basically it does not be required.
