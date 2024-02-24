@@ -36,7 +36,7 @@ Please follow the detailed descriptions for dedicated Wiki Pages in this reposit
 ### Setup repository
 - [@azu/github-label-setup](https://github.com/azu/github-label-setup)
   - CLI tools for declarative label presetting
-  - Please follow the instructions in [Wiki page](https://github.com/hwakabh/.github/wiki/Setup-repository)
+  - Please follow the instructions in [Wiki page](https://github.com/hwakabh/.github/wiki/Initial-labels-setup)
   - config: `.github/config/label-defaults.json`
 
 ### Managing Issues/PRs
