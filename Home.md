@@ -60,6 +60,12 @@ If you can successfully create your repository from fork, you can confirm it the
 - Stale Issues
 - Release Please
 
+## Caveats
+- Referencing default CONTRIBUTING.md
+
+## Good to know
+TBD
+
 ## default label setup
 For setting up default labels, We can use [`azu/github-label-setup`](https://github.com/azu/github-label-setup/tree/master) utilities.
 
