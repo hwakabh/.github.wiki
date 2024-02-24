@@ -1,5 +1,6 @@
 # default label setup
 For setting up default labels, We can use [`azu/github-label-setup`](https://github.com/azu/github-label-setup/tree/master) utilities.
+This tools requires Node.js for installation and GitHub Personal Access Token for run locally.
 
 ### Installations
 ```shell
